@@ -1,0 +1,98 @@
+.home__discount {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.discount__text__title span {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111;
+    display: block;
+}
+
+.discount__text__title h2 {
+    color: #c00;
+    font-size: 45px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.discount__text__title h5 {
+    font-size: 20px;
+    color: #333;
+}
+
+.discount__countdown {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.countdown__item span {
+    font-size: 30px;
+    font-weight: 700;
+    color: #111;
+    display: block;
+}
+
+.countdown__item p {
+    margin-top: 5px;
+    color: #555;
+    font-size: 14px;
+}
+
+.shop-btn {
+    background-color: black;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background-color: #c00;
+}
+
+.services__info i {
+    font-size: 40px;
+    color: #c00;
+    margin-bottom: 10px;
+}
+
+.home__discount {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.discount__text {
+    background-color: #f8f8f8;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+}
+
+.shop-btn {
+    display: inline-block;
+    background-color: transparent;
+    border: 2px solid #000;
+    color: #000;
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+    background-color: #c00;
+    border-color: #c00;
+    color: #fff;
+}
